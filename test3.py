@@ -1,1 +1,1 @@
-print("nee vena sandaiku va")
+print("MONDAY")
