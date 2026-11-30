@@ -1,1 +1,1 @@
-print("MONDAY")
+print("poda venna")
